@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(60deg, #eb0885bb, #da1779, rgb(226, 75, 15));
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 14px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 450px;
+  max-width: 100vw;
+  padding: 30px;
+}
+
+.form-container {
+  padding: 10px;
+}
+
+.form-container.active {
+  display: block;
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-header h1 {
+  color: #333;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.form-header p {
+  color: #666;
+  font-size: 14px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 7px;
+  color: #555;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d2d5d7;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #2676ff;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #2676ff;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-bottom: 15px;
+}
+
+.btn-primary {
+  background: #067eed;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #0596ff;
+  transition: all 0.3s;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #067eed;
+  border: 1px solid #067eed;
+}
+
+.btn-secondary:hover {
+  background: #067eed;
+  color: white;
+}
+
+.alert {
+  padding: 15px;
+  border-radius: 30px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.alert-success {
+  background: #ddf0da;
+  color: #157014;
+  border: 1px solid #a5dc8c;
+}
+
+.alert-error {
+  background: #f7d1d3;
+  color: #721c24;
+  border: 1px solid #f5b6bc;
+}
+
+.dashboard {
+  height: 100vh;
+  padding: 20px;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.dashboard.active {
+  display: block;
+}
+
+.user-info {
+  background: #f7f7f7;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.users-list {
+  max-height: 100px;
+  overflow-y: auto;
+}
+
+.user-item {
+  background: #e7e7e7;
+  padding: 10px;
+  margin-bottom: 5px;
+  border-radius: 10px;
+  border-left: 3px solid #067eed;
+}
+
+.loading {
+  text-align: center;
+  color: #666;
+}
